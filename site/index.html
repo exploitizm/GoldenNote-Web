@@ -1,0 +1,470 @@
+<!doctype html>
+<!-- GoldenNote - Main website page.
+Copyright (C) 2026 GoldenNote contributors
+SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; img-src 'self'; media-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'">
+    <title>GoldenNote — Free Karaoke Game for PS5, PS4, Windows and Linux</title>
+    <meta name="description" content="GoldenNote is a free, open-source karaoke game for homebrew PS5 and PS4 consoles, Windows and Linux. Scan a code on your TV and sing with your phone — no app needed.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GoldenNote — Free Karaoke Game">
+    <meta property="og:description" content="Sing with your phone on PS5, PS4, Windows and Linux. Up to four singers, party games, championships, live pitch scoring and online rooms.">
+    <meta property="og:image" content="img/og-preview.jpg">
+    <meta name="theme-color" content="#310832">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html" aria-label="GoldenNote home">
+                <img class="brand-mark" src="favicon.svg" alt="" width="46" height="46">
+                <span><span class="word-gold">Golden</span><span class="word-note">Note</span></span>
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#party">Party</a></li>
+                    <li><a href="#how">How to play</a></li>
+                    <li><a href="#systems">Systems</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="#download">Downloads</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="wrap hero-copy">
+                <h1 id="hero-title"><img src="img/logo.webp" width="1440" height="478" alt="GoldenNote" fetchpriority="high"></h1>
+                <p class="hero-lead">Turn your phone into a karaoke mic.</p>
+                <p class="hero-platforms">Free, open-source karaoke for homebrew PS5 and PS4, Windows and Linux.</p>
+                <div class="btn-row">
+                    <a class="btn btn-primary watch-trailer" href="media/goldennote-trailer.mp4">
+                        Watch trailer <span class="runtime">1:04</span>
+                    </a>
+                    <a class="btn btn-secondary" href="#download">Release status</a>
+                </div>
+            </div>
+            <figure class="showcase">
+                <picture>
+                    <source srcset="img/hero-singing.webp" type="image/webp">
+                    <img class="tv" src="img/hero-singing.jpg" alt="Sam singing Light Up the Night on the TV, following the pitch bars and lyrics over a sunset skyline" width="960" height="540">
+                </picture>
+                <img class="handset" src="img/phone-live.webp" alt="Singer 1’s phone showing a live D sharp and the microphone level" width="390" height="844">
+            </figure>
+        </section>
+
+        <dialog id="trailer" aria-labelledby="trailer-title">
+            <div class="trailer-bar">
+                <h2 id="trailer-title">GoldenNote party trailer</h2>
+                <button type="button" aria-label="Close trailer" autofocus>×</button>
+            </div>
+            <video controls playsinline preload="none" width="1280" height="720"
+                   aria-label="GoldenNote party trailer" aria-describedby="trailer-info"></video>
+            <div class="trailer-bar">
+                <span id="trailer-info">Music: Neon Encore</span>
+                <a href="#download">Release status</a>
+            </div>
+        </dialog>
+
+        <section class="section" id="features" aria-labelledby="features-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="features-title">Built for the living room</h2>
+                    <p>Sing solo, share a duet or get four friends on the same track.</p>
+                </div>
+
+                <div class="story-list">
+                    <article class="story">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-phones.webp">
+                                <picture>
+                                    <source srcset="img/screen-phones.webp" type="image/webp">
+                                    <img src="img/screen-phones.jpg" alt="Add a phone screen with a QR code, three setup steps, and two connected phones showing live voice levels" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                            <figcaption>Example only. Scan the code on your own screen to connect.</figcaption>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">No app required</span>
+                            <h3>Scan the code and sing</h3>
+                            <p>Connect to your home Wi-Fi and scan the code on your TV. Tap <strong>Start singing</strong> in your browser and allow microphone access.</p>
+                            <p>Your phone measures pitch locally. Only notes, levels and timing go to the game. You can calibrate each phone separately.</p>
+                            <a href="help.html#phones">Phone setup guide</a>
+                        </div>
+                    </article>
+
+                    <article class="story story--flip">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-results.webp">
+                                <picture>
+                                    <source srcset="img/screen-results.webp" type="image/webp">
+                                    <img src="img/screen-results.jpg" alt="Four-singer results screen showing colour-coded scores, a gold winner frame, ratings, and line-by-line accuracy bars" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">Solo, duets &amp; groups</span>
+                            <h3>Chase the golden notes</h3>
+                            <p>Follow your colour on the pitch track. Hit a golden note for bonus points, then compare scores and see which lines you sang best.</p>
+                            <p>Choose Easy, Normal, or Hard for your session, and track personal best scores locally on your console or PC.</p>
+                        </div>
+                    </article>
+
+                    <article class="story">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-online.webp">
+                                <picture>
+                                    <source srcset="img/screen-online.webp" type="image/webp">
+                                    <img src="img/screen-online.jpg" alt="Online room screen showing a five-letter room code, four consoles with generated word-list singer names, and a Pick a song button" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">Cross-system rooms</span>
+                            <h3>Sing online with friends</h3>
+                            <p>Create a room and share its five-letter code with friends on PS5, PS4, Windows, or Linux. Up to four consoles and eight singers can sing the same song together, with no accounts needed.</p>
+                            <p>Every system plays its own video and scores its own microphones — only scores, timing, and short pitch trails travel over the internet.</p>
+                        </div>
+                    </article>
+
+                    <article class="story story--flip">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-songs.webp">
+                                <picture>
+                                    <source srcset="img/screen-songs.webp" type="image/webp">
+                                    <img src="img/screen-songs.jpg" alt="Song browser grid with search, filters, sorting, a Surprise me button and a favourite marked with a heart" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">UltraStar compatible</span>
+                            <h3>Find your next song</h3>
+                            <p>GoldenNote reads standard UltraStar <code>.txt</code> song charts, including duet parts and video tags. Search by title or artist, filter by language, decade or duets, and save your favourites. Can’t decide? Choose <strong>Surprise me</strong>.</p>
+                            <p>Bring your own UltraStar charts. The game comes without songs.</p>
+                            <a href="help.html#songs">How to add songs</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="party" aria-labelledby="party-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="party-title">Make it a party</h2>
+                    <p>Queue songs from the sofa, play party games and let everyone else cheer from their phones.</p>
+                </div>
+
+                <div class="story-list">
+                    <article class="story">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-party.webp">
+                                <picture>
+                                    <source srcset="img/screen-party.webp" type="image/webp">
+                                    <img src="img/screen-party.jpg" alt="Party dashboard with the next duet, a song queue, party games, championships and a QR code for guests" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                            <figcaption>Example only. Scan the code on your own screen to join.</figcaption>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">Party Mode</span>
+                            <h3>Keep the songs coming</h3>
+                            <p>Guests scan the party code to browse songs, send requests and follow the queue in their phone browser. They don’t need a microphone to join.</p>
+                            <p>Fair turns gives the next song to whoever has sung least. As host you can approve requests, reorder the queue and set the countdown between songs.</p>
+                            <a href="help.html#party">How to host a party</a>
+                        </div>
+                    </article>
+
+                    <article class="story story--flip">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-games.webp">
+                                <picture>
+                                    <source srcset="img/screen-games.webp" type="image/webp">
+                                    <img src="img/screen-games.jpg" alt="Party Games screen with eight cards, from Pass the Mic to Relay Karaoke" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">Eight party games</span>
+                            <h3>Compete or team up</h3>
+                            <p>Choose from five competitions and three co-op games. Most work with a single microphone passed around the room.</p>
+                            <p>King of the Stage and Perfect Harmony need at least two microphones. Phones count.</p>
+                        </div>
+                    </article>
+
+                    <ul class="game-list" aria-label="Party games">
+                        <li class="game-item">
+                            <h4>Pass the Mic</h4>
+                            <span class="game-size">2–16 singers</span>
+                            <p>One song, cut into turns. Take the microphone when your name comes up.</p>
+                        </li>
+                        <li class="game-item">
+                            <h4>Golden Duel</h4>
+                            <span class="game-size">2 singers</span>
+                            <p>Sing the same notes and pull the meter your way. Play one song, best of three or best of five.</p>
+                        </li>
+                        <li class="game-item">
+                            <h4>Battle of the Bands</h4>
+                            <span class="game-size">4–16 singers</span>
+                            <p>Two teams meet in solos, relays, duets and a finale worth double.</p>
+                        </li>
+                        <li class="game-item">
+                            <h4>King of the Stage</h4>
+                            <span class="game-size">3–16 singers</span>
+                            <p>Win and you stay on. The next challenger is already in line.</p>
+                        </li>
+                        <li class="game-item">
+                            <h4>Last Singer Standing</h4>
+                            <span class="game-size">3–16 singers</span>
+                            <p>The lowest score is at risk each round, until two are left for the final.</p>
+                        </li>
+                        <li class="game-item">
+                            <h4>Save the Show</h4>
+                            <span class="game-size">1–16 singers · Co-op</span>
+                            <p>Sing well to keep the crowd’s energy up before the show is over.</p>
+                        </li>
+                        <li class="game-item">
+                            <h4>Perfect Harmony</h4>
+                            <span class="game-size">2–4 singers · Co-op</span>
+                            <p>Match each other’s timing and pitch, each on your own microphone.</p>
+                        </li>
+                        <li class="game-item">
+                            <h4>Relay Karaoke</h4>
+                            <span class="game-size">2–16 singers · Co-op</span>
+                            <p>Hand the song from singer to singer and build one shared score.</p>
+                        </li>
+                    </ul>
+
+                    <article class="story">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-championship.webp">
+                                <picture>
+                                    <source srcset="img/screen-championship.webp" type="image/webp">
+                                    <img src="img/screen-championship.jpg" alt="Champion Reveal podium with Sam first, Alex second and Riley third after the GoldenNote Cup final" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">Championships</span>
+                            <h3>Crown a champion</h3>
+                            <p>Run a GoldenNote Cup knockout, a Superstar League or a mixed Party Decathlon for up to 16 singers.</p>
+                            <p>Prefer to work together? Take the co-op World Tour through five venues, or build and save your own championship.</p>
+                        </div>
+                    </article>
+
+                    <article class="story story--flip">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-challenges.webp">
+                                <picture>
+                                    <source srcset="img/screen-challenges.webp" type="image/webp">
+                                    <img src="img/screen-challenges.jpg" alt="Challenges screen with nine options, including Blind Karaoke, Combo Rush and Chaos Mode" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">Nine challenges</span>
+                            <h3>Change the rules</h3>
+                            <p>Hide the lyrics with Blind Karaoke, build a multiplier in Combo Rush or guess the Mystery Song. Chaos Mode switches challenges on as you sing.</p>
+                            <p>Challenges are off until you choose them, and their scores stay separate from your normal personal bests.</p>
+                        </div>
+                    </article>
+
+                    <article class="story">
+                        <figure class="screen-frame story-media">
+                            <a href="img/screen-audience.webp">
+                                <picture>
+                                    <source srcset="img/screen-audience.webp" type="image/webp">
+                                    <img src="img/screen-audience.jpg" alt="A singer on the TV beside a phone showing reaction buttons and the Audience Buzz meter" width="960" height="540" loading="lazy">
+                                </picture>
+                            </a>
+                        </figure>
+                        <div class="story-copy">
+                            <span class="story-tag">For the audience</span>
+                            <h3>Cheer, vote and predict</h3>
+                            <p>Turn on Audience and guests can send live reactions, vote for their favourites and predict who will win, all from their phones.</p>
+                            <p>You can also let them pick the next song or challenge. Nothing the audience does changes a singer’s score.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="how" aria-labelledby="how-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="how-title">Ready to sing in three steps</h2>
+                    <p>No accounts to make and no phone app to install.</p>
+                </div>
+
+                <ol class="steps-track">
+                    <li class="step-item">
+                        <span class="step-num">01</span>
+                        <h3>Start</h3>
+                        <p>Copy your own UltraStar song folders into GoldenNote's songs folder and launch the game on your console or PC.</p>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-num">02</span>
+                        <h3>Scan the code</h3>
+                        <p>Open <strong>Microphones</strong>, choose <strong>Add a phone</strong> and scan the QR code. Up to four phones can join on the same Wi-Fi.</p>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-num">03</span>
+                        <h3>Sing</h3>
+                        <p>Pick a song, choose who sings and which duet part, and follow the glowing note bars and lyrics together.</p>
+                    </li>
+                </ol>
+                <div class="demo-row">
+                    <figure class="screen-frame">
+                        <a href="img/screen-home.webp">
+                            <picture>
+                                <source srcset="img/screen-home.webp" type="image/webp">
+                                <img src="img/screen-home.jpg" width="960" height="540" loading="lazy" alt="GoldenNote Home with Sing selected, followed by Online, Microphones, Settings, Party and Profiles">
+                            </picture>
+                        </a>
+                    </figure>
+                    <div class="track-demo">
+                        <h3>Follow the pitch</h3>
+                        <p>Sing higher for the upper bars and lower for the ones beneath them. Hold each note for the length of its bar.</p>
+                        <div class="note-stage is-playing" id="note-stage" aria-label="Animated note bar preview showing pitch bars filling across the now line">
+                            <div class="note-stage-head">
+                                <span>Golden note track</span>
+                                <span class="note-stage-score" id="stage-score">6 640 pts</span>
+                            </div>
+                            <div class="pitch-lanes" aria-hidden="true">
+                                <span class="now-line"></span>
+                                <span class="note-bar note-1"><span class="note-fill"></span></span>
+                                <span class="note-bar note-2"><span class="note-fill"></span></span>
+                                <span class="note-bar note-3"><span class="note-fill"></span></span>
+                                <span class="note-bar note-4"><span class="note-fill"></span></span>
+                                <span class="note-bar note-5"><span class="note-fill"></span></span>
+                            </div>
+                            <p class="note-lyric" aria-hidden="true"><span class="sung">Hold the </span><span class="gold-word">light</span> for me</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="systems" aria-labelledby="systems-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="systems-title">Supported systems</h2>
+                    <p>Check what you need to play on your console or computer.</p>
+                </div>
+
+                <div class="system-list">
+                    <article class="system-row">
+                        <div class="system-head">
+                            <h3>PlayStation 5</h3>
+                            <span class="badge badge--homebrew">Homebrew consoles only</span>
+                        </div>
+                        <p>Main target. Tested on firmware 12.70 with ShadowMount+: song library, covers, YouTube playback, DualSense microphone, phone microphones, and scoring work on the console.</p>
+                        <p>Online rooms are built in and have been tested between a PS5 and a PC.</p>
+                    </article>
+
+                    <article class="system-row">
+                        <div class="system-head">
+                            <h3>PlayStation 4</h3>
+                            <span class="badge badge--homebrew">Homebrew consoles only</span>
+                        </div>
+                        <p>Tested on a real PS4: song scanning, covers, 720p H.264 playback, phone microphones, and scoring work. Wired DualShock 4 headsets are supported but haven’t been tested yet.</p>
+                        <p>Needs two graphics modules copied from your own console (never included). Online rooms are built in and awaiting a console test.</p>
+                    </article>
+
+                    <article class="system-row">
+                        <div class="system-head">
+                            <h3>Windows</h3>
+                            <span class="badge">Native build</span>
+                        </div>
+                        <p>Tested on Windows for song scanning, singing, and connecting to the online room server.</p>
+                        <p>Choose up to four local microphones or use phones on your home Wi-Fi.</p>
+                    </article>
+
+                    <article class="system-row">
+                        <div class="system-head">
+                            <h3>Linux</h3>
+                            <span class="badge">Build from source</span>
+                        </div>
+                        <p>Use <code>make pc</code> and <code>make run-pc</code> for the windowed developer build. It uses your system libraries.</p>
+                    </article>
+                </div>
+
+                <div class="callout">
+                    <p>Online leaderboards, a built-in song library and console support for SingStar USB microphones are still planned.</p>
+                    <p>GoldenNote only runs on PS5 and PS4 consoles that already run homebrew. This site does not cover jailbreaking.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="download" aria-labelledby="download-title">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 id="download-title">Downloads</h2>
+                    <p>Public packages will appear here once the release checklist is complete. No songs are included in any package.</p>
+                </div>
+
+                <div class="download-panel" id="release-list">
+                    <!-- releases:start -->
+                    <div class="download-row">
+                        <div class="download-name">PS5<span class="download-req">Homebrew console only</span></div>
+                        <p class="download-note">Tested on firmware 12.70 with ShadowMount+. Distributed as a folder/ZIP with full source.</p>
+                        <div class="download-status"><span class="badge badge--soon">Coming soon</span></div>
+                    </div>
+                    <div class="download-row">
+                        <div class="download-name">PS4<span class="download-req">Homebrew console only</span></div>
+                        <p class="download-note">Requires two graphics modules from your own PS4 (never bundled). Distributed as a PKG with full source.</p>
+                        <div class="download-status"><span class="badge badge--soon">Coming soon</span></div>
+                    </div>
+                    <div class="download-row">
+                        <div class="download-name">Windows<span class="download-req">Windows 64-bit</span></div>
+                        <p class="download-note">Portable folder with required libraries and licences.</p>
+                        <div class="download-status"><span class="badge badge--soon">Coming soon</span></div>
+                    </div>
+                    <div class="download-row">
+                        <div class="download-name">Linux<span class="download-req">Build from source</span></div>
+                        <p class="download-note">Developer build using your system libraries (make pc / make run-pc).</p>
+                        <div class="download-status"><span class="badge badge--soon">Coming soon</span></div>
+                    </div>
+                    <!-- releases:end -->
+                </div>
+
+                <div class="callout">
+                    <p><strong>Free software under GPL-3.0-or-later.</strong> Complete source code will be published beside every download on the project page (link coming when published).</p>
+                    <p>Need help setting up songs, phones, or calibration? Read the <a href="help.html">Help guide</a>, check <a href="privacy.html">Privacy</a>, or see everyone who made GoldenNote possible on <a href="credits.html">Credits</a>.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <strong><span class="word-gold">Golden</span><span class="word-note">Note</span></strong> · Free karaoke software (GPL-3.0-or-later)
+                </div>
+                <ul class="footer-links">
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="credits.html">Credits</a></li>
+                </ul>
+            </div>
+            <p class="footer-legal">
+                GoldenNote is an independent open-source project and is not connected with, endorsed by, or approved by Sony Interactive Entertainment, Microsoft, Google/YouTube, or any other karaoke game. PlayStation, PS5, PS4, DualSense, DualShock, Windows, and YouTube are trademarks of their respective owners. Contact and bug reports go through the project page (link coming when published). This website sets no cookies and makes no outside requests.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/trailer.js" defer></script>
+    <script src="js/stage.js" defer></script>
+</body>
+</html>

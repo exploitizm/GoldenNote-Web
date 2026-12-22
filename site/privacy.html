@@ -1,0 +1,111 @@
+<!doctype html>
+<!-- GoldenNote - Privacy page describing the website and the game's online rooms.
+Copyright (C) 2026 GoldenNote contributors
+SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'">
+    <title>Privacy — GoldenNote</title>
+    <meta name="description" content="How GoldenNote handles your voice, phone microphones, online rooms, and this website. No accounts, no voice uploads, no tracking.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Privacy — GoldenNote">
+    <meta property="og:description" content="No accounts, your voice stays at home, and this website sets no cookies or trackers.">
+    <meta property="og:image" content="img/og-preview.jpg">
+    <meta name="theme-color" content="#310832">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html" aria-label="GoldenNote home">
+                <img class="brand-mark" src="favicon.svg" alt="" width="46" height="46">
+                <span><span class="word-gold">Golden</span><span class="word-note">Note</span></span>
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#party">Party</a></li>
+                    <li><a href="index.html#how">How to play</a></li>
+                    <li><a href="index.html#systems">Systems</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="index.html#download">Downloads</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="wrap">
+                <h1>Privacy</h1>
+                <p>No accounts, no voice recordings leaving your home, and no tracking on this website.</p>
+            </div>
+        </section>
+
+        <div class="wrap prose">
+            <h2>Your voice stays at home</h2>
+            <p>When you sing with a phone, pitch detection runs directly inside your phone's browser. Your phone sends only detected musical notes, volume levels, and clock timing over your local home Wi-Fi to your console or PC.</p>
+            <p>No voice recording ever leaves your phone, console, or PC — not even during online rooms. Singers in online rooms do not hear each other.</p>
+
+            <h2>No accounts</h2>
+            <p>GoldenNote has no user accounts and no sign-up. In online rooms, singers are named from built-in word lists (such as <em>Amber Acorn 27</em>).</p>
+
+            <h2>Parties and profiles</h2>
+            <p>Names you type for profiles and party guests are saved on your console or PC with their scores, favourites and party history. Everyone at the party can see the names. A party summary you save also contains them.</p>
+            <p>Guest phones talk directly to your console or PC over your home Wi-Fi. Joining as a spectator never asks for the microphone. Other guests can’t see how someone voted.</p>
+
+            <h2>Online rooms</h2>
+            <p>Online play is <strong>off by default</strong> until you turn it on, and the game explains what is sent before connecting for the first time.</p>
+            <p>While you are in an online room, your console or PC sends only small JSON messages over a secure WebSocket connection:</p>
+            <ul>
+                <li>Protocol version, game version, and scoring version.</li>
+                <li>Generated word-list singer names and seat numbers.</li>
+                <li>A 32-character fingerprint of the song chart (a hash of its notes and timings, never the lyrics, song file, or file name).</li>
+                <li>Chosen duet part, difficulty, live scores, phrase accuracy, playback state, and a short pitch trail for drawing.</li>
+                <li>A random room secret kept on your device so you can reconnect to your seat if your connection drops.</li>
+            </ul>
+            <p><strong>What is never sent:</strong> voice audio, video, song files, PlayStation Network names, email addresses, console serial numbers, homebrew/jailbreak details, or lists of other titles.</p>
+            <p><strong>Internet address (IP):</strong> The room server runs on Cloudflare Workers and Durable Objects. As with any website or online service, the server's provider sees your internet address while you connect (and uses it for rate limiting). GoldenNote does not store IP addresses in room data.</p>
+
+            <h2>YouTube video playback</h2>
+            <p>Song videos play directly from YouTube on your console or PC. YouTube's own privacy policy applies when your device loads videos from YouTube. If you optionally sign in to YouTube inside Settings, your sign-in stays in your device's local data folder and is never sent to GoldenNote's room server.</p>
+
+            <h2>Local logs</h2>
+            <p>Diagnostic logs stay on your own console or PC. They never contain sign-in tokens, cookies, passwords, or voice recordings.</p>
+
+            <h2>This website</h2>
+            <p>This website is completely static and self-hosted:</p>
+            <ul>
+                <li>No cookies and no local storage tracking.</li>
+                <li>No analytics, no visitor counters, and no advertising scripts.</li>
+                <li>No requests to outside servers — all fonts, images, styles, and scripts are served directly from this site under a strict Content Security Policy.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <strong><span class="word-gold">Golden</span><span class="word-note">Note</span></strong> · Free karaoke software (GPL-3.0-or-later)
+                </div>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="credits.html">Credits</a></li>
+                </ul>
+            </div>
+            <p class="footer-legal">
+                GoldenNote is an independent open-source project and is not connected with, endorsed by, or approved by Sony Interactive Entertainment, Microsoft, Google/YouTube, or any other karaoke game. PlayStation, PS5, PS4, Windows, and YouTube are trademarks of their respective owners. Contact goes through the project page (link coming when published).
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

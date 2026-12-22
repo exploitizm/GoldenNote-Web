@@ -1,0 +1,50 @@
+{
+  "project_url": "",
+  "project_label": "Project page (coming soon)",
+  "platforms": [
+    {
+      "id": "ps5",
+      "name": "PS5",
+      "requirement": "Homebrew console only",
+      "available": false,
+      "status": "Coming soon",
+      "version": "",
+      "url": "",
+      "source_url": "",
+      "note": "Tested on firmware 12.70 with ShadowMount+. Distributed as a folder/ZIP with full source."
+    },
+    {
+      "id": "ps4",
+      "name": "PS4",
+      "requirement": "Homebrew console only",
+      "available": false,
+      "status": "Coming soon",
+      "version": "",
+      "url": "",
+      "source_url": "",
+      "note": "Requires two graphics modules from your own PS4 (never bundled). Distributed as a PKG with full source."
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "requirement": "Windows 64-bit",
+      "available": false,
+      "status": "Coming soon",
+      "version": "",
+      "url": "",
+      "source_url": "",
+      "note": "Portable folder with required libraries and licences."
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "requirement": "Build from source",
+      "available": false,
+      "status": "Coming soon",
+      "version": "",
+      "url": "",
+      "source_url": "",
+      "note": "Developer build using your system libraries (make pc / make run-pc)."
+    }
+  ]
+}

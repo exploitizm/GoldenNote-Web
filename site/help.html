@@ -1,0 +1,175 @@
+<!doctype html>
+<!-- GoldenNote - Help page: songs, phones, calibration, firewall, and FAQ.
+Copyright (C) 2026 GoldenNote contributors
+SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'">
+    <title>Help — GoldenNote</title>
+    <meta name="description" content="How to add your own UltraStar songs, connect phones as microphones, calibrate delay, and configure your home firewall for GoldenNote.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Help — GoldenNote">
+    <meta property="og:description" content="Setup guide for UltraStar songs, phone microphones, calibration, and home Wi-Fi.">
+    <meta property="og:image" content="img/og-preview.jpg">
+    <meta name="theme-color" content="#310832">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html" aria-label="GoldenNote home">
+                <img class="brand-mark" src="favicon.svg" alt="" width="46" height="46">
+                <span><span class="word-gold">Golden</span><span class="word-note">Note</span></span>
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#party">Party</a></li>
+                    <li><a href="index.html#how">How to play</a></li>
+                    <li><a href="index.html#systems">Systems</a></li>
+                    <li><a href="help.html" aria-current="page">Help</a></li>
+                    <li><a href="index.html#download">Downloads</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="wrap">
+                <h1>Help &amp; setup</h1>
+                <p>Everything you need to add your own songs, connect phones as microphones, and keep lyrics and scoring in time.</p>
+            </div>
+        </section>
+
+        <div class="wrap prose">
+            <h2 id="songs">Adding songs</h2>
+            <p><strong>No songs are included with GoldenNote.</strong> The game plays your own UltraStar <code>.txt</code> song charts, using the YouTube video named in each chart.</p>
+            <p>Put one folder per song (containing its <code>.txt</code> chart file) inside GoldenNote's songs folder:</p>
+            <ul>
+                <li><strong>PS5:</strong> <code>/data/GoldenNote/songs/</code></li>
+                <li><strong>PS4:</strong> <code>/data/GoldenNote/songs/</code></li>
+                <li><strong>Windows:</strong> <code>Documents\GoldenNote\songs</code></li>
+                <li><strong>Linux:</strong> <code>~/GoldenNote/songs</code></li>
+            </ul>
+            <p>When you add or remove songs, open <strong>Settings</strong> and scan again, or restart the game. Non-chart <code>.txt</code> files are skipped automatically.</p>
+
+            <h2 id="phones">Using phones as microphones</h2>
+            <p>Up to four phones can sing at once over your home Wi-Fi, with no phone app to install.</p>
+            <ol>
+                <li>Make sure your phone and your console or PC are on the <strong>same home Wi-Fi network</strong>.</li>
+                <li>In GoldenNote, open <strong>Microphones</strong> and choose <strong>Add a phone</strong>.</li>
+                <li>Scan the QR code with your phone camera.</li>
+                <li>Because your console or PC creates its own local HTTPS certificate, your browser shows a one-time security warning. Check that the address matches the screen, accept it once, then tap <strong>Start singing</strong> and allow microphone access.</li>
+            </ol>
+            <p>Phones are assigned to Singers 1 through 4 in the order they connect, and you can reassign any microphone on the <strong>Microphones</strong> screen.</p>
+
+            <div class="phone-guide">
+                <img src="img/phone.webp" alt="Phone microphone page with the Start singing button" width="390" height="844" loading="lazy">
+                <img src="img/phone-live.webp" alt="Active phone microphone showing the current pitch and level" width="390" height="844" loading="lazy">
+            </div>
+            <figure class="screen-frame">
+                <a href="img/screen-mics.webp">
+                    <picture>
+                        <source srcset="img/screen-mics.webp" type="image/webp">
+                        <img src="img/screen-mics.jpg" alt="Microphones screen listing controller and four connected phones with live volume bars, singer assignments, individual delays, and a Calibrate all button" width="960" height="540" loading="lazy">
+                    </picture>
+                </a>
+                <figcaption>The Microphones screen shows every connected phone, its live volume level, its singer number, and its calibrated delay.</figcaption>
+            </figure>
+
+            <h2 id="party">Hosting a party</h2>
+            <ol>
+                <li>Choose <strong>Party</strong> on Home, then <strong>Start party</strong>. To go straight to a game, choose <strong>Start with party games</strong>.</li>
+                <li>Ask guests on the same Wi-Fi to scan the code on the <strong>party dashboard</strong>. This is a different code from the one in Microphones. The same certificate warning appears, so check the address before accepting it.</li>
+                <li>Guests choose a name and join as a singer or spectator. You can also add people without a phone under <strong>Singers</strong>.</li>
+                <li>Add songs yourself or let guests request them, then choose <strong>Up next</strong>.</li>
+            </ol>
+            <p>You’ll find <strong>Party games</strong> and <strong>Championships</strong> on the party dashboard. <strong>Audience</strong> is off until you turn it on there.</p>
+            <p>If GoldenNote closes during a party, you can resume it the next time you open the game. Guests will need to scan the new code.</p>
+
+            <h2 id="calibration">Calibration</h2>
+            <p>Every TV, soundbar, and phone adds a slightly different audio delay. Calibrating tells GoldenNote how late each microphone hears the TV so your voice lines up with the note bars.</p>
+            <ul>
+                <li>Open <strong>Microphones</strong> and select <strong>Calibrate all</strong> to measure every connected mic in one short series of clicks, or select a single card to calibrate just that microphone.</li>
+                <li>Hold the phone near where you will sing, turn the TV to normal playing volume, and stay quiet during the clicks.</li>
+                <li>Good measurements are saved automatically. If a mic is too noisy or quiet, you can repeat it on its own or adjust the delay by hand in 5 ms steps.</li>
+                <li>If lyrics feel slightly early or late compared to the sound from your TV, adjust the display timing offset in Settings.</li>
+            </ul>
+
+            <h2 id="firewall">Firewall &amp; home network</h2>
+            <p>Phones talk directly to your console or PC over your local network — nothing goes through an outside server.</p>
+            <ul>
+                <li><strong>Ports:</strong> GoldenNote listens for phones on local TCP port <code>8443</code> (falling back to <code>9443</code>, <code>10443</code>, <code>18443</code>, <code>28443</code>, or <code>38443</code> if busy).</li>
+                <li><strong>Windows &amp; Linux firewalls:</strong> When your firewall asks, allow GoldenNote on your <strong>private</strong> (home) network.</li>
+                <li><strong>Router settings:</strong> If the phone cannot reach the QR link at all, check that your phone is not on a Guest Wi-Fi network and that router "AP isolation" or "client isolation" is turned off.</li>
+                <li><strong>VPNs:</strong> Turn off active VPNs on the phone while scanning the local QR code so your phone can reach your home network address.</li>
+            </ul>
+
+            <h2 id="ps4-note">Note for PS4 consoles</h2>
+            <p>On a homebrew PS4, GoldenNote needs two graphics modules copied from your own console into <code>/data/GoldenNote/modules/</code> before the first launch. Those files belong to Sony and are never included in any download.</p>
+
+            <h2 id="faq">Frequent questions</h2>
+            <div class="faq-list">
+                <details>
+                    <summary>Are any songs included?</summary>
+                    <p>No. GoldenNote ships with no songs or lyrics. Add your own UltraStar <code>.txt</code> song folders.</p>
+                </details>
+                <details>
+                    <summary>Does my phone need an app?</summary>
+                    <p>No. Your phone opens a small web page hosted directly by your console or PC over your home Wi-Fi.</p>
+                </details>
+                <details>
+                    <summary>Can more than four people join a party?</summary>
+                    <p>Yes. Up to four people sing at once, but most party games and championships take up to 16 singers in turns. Spectators can join from their phones too.</p>
+                </details>
+                <details>
+                    <summary>Do party games work online?</summary>
+                    <p>No. Parties are for people in the same room. Online rooms are separate.</p>
+                </details>
+                <details>
+                    <summary>Can PS5, PS4, Windows and Linux play together online?</summary>
+                    <p>Yes. Create an online room, share the five-letter code, and pick any song that every system in the room already has. Up to four systems and eight singers can join one room.</p>
+                </details>
+                <details>
+                    <summary>Do SingStar USB microphones work?</summary>
+                    <p>On PC, try <strong>Microphones → Add a microphone</strong>. If your adapter presents two channels, choose the left and right microphone option. SingStar USB support on consoles is still planned.</p>
+                </details>
+                <details>
+                    <summary>Are there online leaderboards?</summary>
+                    <p>Not yet. High scores are saved locally on your own console or PC.</p>
+                </details>
+                <details>
+                    <summary>Where can I report a problem or ask a question?</summary>
+                    <p>Through the project page (link coming when published).</p>
+                </details>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <strong><span class="word-gold">Golden</span><span class="word-note">Note</span></strong> · Free karaoke software (GPL-3.0-or-later)
+                </div>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="credits.html">Credits</a></li>
+                </ul>
+            </div>
+            <p class="footer-legal">
+                GoldenNote is an independent open-source project and is not connected with, endorsed by, or approved by Sony Interactive Entertainment, Microsoft, Google/YouTube, or any other karaoke game. PlayStation, PS5, PS4, DualSense, DualShock, Windows, and YouTube are trademarks of their respective owners. This website sets no cookies and makes no outside requests.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

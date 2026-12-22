@@ -1,0 +1,33 @@
+<svg preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <title>GoldenNote Disco stage</title>
+  <defs>
+    <radialGradient id="plum" cx=".48" cy=".34" r=".77">
+      <stop stop-color="#48154B"/><stop offset=".67" stop-color="#310832"/><stop offset="1" stop-color="#210523"/>
+    </radialGradient>
+    <path id="glint" d="M0 -1 C.08 -.18 .18 -.08 1 0 C.18 .08 .08 .18 0 1 C-.08 .18 -.18 .08 -1 0 C-.18 -.08 -.08 -.18 0 -1"/>
+    <g id="edge">
+      <path fill="#18D1C9" d="M-10 410 C310 488 222 952 744 1090H-10Z"/>
+      <path fill="#FF406C" d="M-10 494 C266 548 212 980 678 1090H-10Z"/>
+      <path fill="#FF8512" d="M-10 578 C213 620 197 1002 580 1090H-10Z"/>
+      <path fill="#FFD00A" d="M-10 662 C177 714 179 1018 477 1090H-10Z"/>
+      <path fill="#310832" d="M-10 749 C132 812 146 1030 364 1090H-10Z"/>
+    </g>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#plum)"/>
+  <use href="#edge"/>
+  <use href="#edge" transform="translate(1920 -235) scale(-1 1.22)"/>
+  <g fill="#FFEBC9">
+    <use href="#glint" transform="translate(266 300) scale(33 40)"/>
+    <use href="#glint" transform="translate(1640 212) scale(39 46)"/>
+    <use href="#glint" transform="translate(1504 718) scale(21 27)"/>
+    <use href="#glint" transform="translate(490 795) scale(10 13)"/>
+    <use href="#glint" transform="translate(170 125) scale(8 10)"/>
+  </g>
+  <g fill="#FFD00A">
+    <use href="#glint" transform="translate(228 100) scale(15 19)"/>
+    <use href="#glint" transform="translate(1678 352) scale(13 17)"/>
+    <use href="#glint" transform="translate(1625 478) scale(20 25)"/>
+    <use href="#glint" transform="translate(242 594) scale(18 22)"/>
+    <use href="#glint" transform="translate(1730 95) scale(9 11)"/>
+  </g>
+</svg>

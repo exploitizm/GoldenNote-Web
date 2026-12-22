@@ -1,0 +1,5 @@
+# GoldenNote - Generated website output.
+dist/
+build/
+__pycache__/
+*.pyc

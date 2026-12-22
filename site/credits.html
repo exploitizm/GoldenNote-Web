@@ -1,0 +1,163 @@
+<!doctype html>
+<!-- GoldenNote - Open source licence and third-party credits page.
+Copyright (C) 2026 GoldenNote contributors
+SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'">
+    <title>Credits &amp; Open Source — GoldenNote</title>
+    <meta name="description" content="GoldenNote is licensed under GPL-3.0-or-later. Credits and third-party notices for ytps5, ps5-homebrew-ui, EVO-PLAYER-PS5, FFmpeg, fonts, and libraries.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Credits &amp; Open Source — GoldenNote">
+    <meta property="og:description" content="Open-source licence, source availability, and third-party notices for GoldenNote.">
+    <meta property="og:image" content="img/og-preview.jpg">
+    <meta name="theme-color" content="#310832">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html" aria-label="GoldenNote home">
+                <img class="brand-mark" src="favicon.svg" alt="" width="46" height="46">
+                <span><span class="word-gold">Golden</span><span class="word-note">Note</span></span>
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#party">Party</a></li>
+                    <li><a href="index.html#how">How to play</a></li>
+                    <li><a href="index.html#systems">Systems</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="index.html#download">Downloads</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="wrap">
+                <h1>Open source &amp; credits</h1>
+                <p>GoldenNote is free software under the GNU General Public License, version 3 or later, built on the work of the homebrew and open-source community.</p>
+            </div>
+        </section>
+
+        <div class="wrap prose">
+            <h2>Licence &amp; source code</h2>
+            <p>GoldenNote is Copyright (C) 2026 GoldenNote contributors, with many files Copyright (C) 2026 BlackBearReloaded. You may use, study, modify, and share it under the <strong>GPL-3.0-or-later</strong> licence. It comes <strong>without any warranty</strong>.</p>
+            <p>Whenever a package is released, its complete corresponding source code — both GoldenNote's own source and the upstream library archives in their built versions — will be provided beside the download on the project page (link coming when published). Contact and source inquiries also go through the project page.</p>
+            <p>This software is based in part on the work of the Independent JPEG Group.</p>
+
+            <h2>Foundations</h2>
+            <ul>
+                <li><strong>ytps5 (youtube-tv)</strong> — The YouTube app GoldenNote was forked from: YouTube engine, video player, console layer, and UI kit. Copyright (C) 2026 BlackBearReloaded (file headers); (C) 2026 haasele (commits). GPL-3.0-or-later.</li>
+                <li><strong>PS5 Native App Boilerplate, ps5-homebrew-ui, ProsperoRadio, ProsperoLichess, ProsperoPuzzles, and ProsperoEden sound effects</strong> — Start-up code, build tools, network layer, drawing, UI kit, sound mixer, and menu cues. Copyright (C) 2026 BlackBearReloaded. GPL-3.0-or-later.</li>
+                <li><strong>EVO-PLAYER-PS5</strong> — AGC renderer and shaders (including parts from Anime4K by bloc97, AMD FidelityFX Super Resolution by AMD, and colour conversion after libplacebo). Copyright (C) 2026 EVO Player contributors (sainsaji); (C) 2025-2026 ProsperoPlayer contributors; (C) 1997-2018 Sam Lantinga. GPL-3.0-or-later / MIT / LGPL-2.1-or-later / Zlib.</li>
+                <li><strong>ps5-opengl</strong> — OpenGL on PS5, using <strong>Mesa</strong>, <strong>OpenGNM / OpenGNM PSBC</strong>, and <strong>SPIRV-Headers</strong>. Copyright (C) 2026 BlackBearReloaded; Mesa contributors; OpenGNM contributors; The Khronos Group Inc. GPL-3.0-or-later / MIT.</li>
+                <li><strong>OpenOrbis PS4 Toolchain</strong> &amp; <strong>libultraship (PS4 branch)</strong> — PS4 start-up object, open-source dummy modules, musl libc, and Piglet startup sequence (adapted from Ship of Harkinian's PS4 port, Copyright (c) 2022 kenix3 and contributors). GPL-3.0-or-later / MIT.</li>
+                <li><strong>SharpProspero</strong> — Packaging tool concepts (build-time only). Copyright (C) 2026 SvenGDK. GPL-3.0-or-later.</li>
+            </ul>
+
+            <h2>Libraries &amp; fonts</h2>
+            <p>The full version list, checksums, and licence texts are included in every package in <code>THIRD_PARTY_NOTICES.md</code> and <code>licences/</code>.</p>
+
+            <div class="table-scroll">
+                <table class="credits-table">
+                    <thead>
+                        <tr>
+                            <th>Component</th>
+                            <th>Role</th>
+                            <th>Copyright &amp; Licence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>FFmpeg</td>
+                            <td>Video &amp; audio decoding, resampling</td>
+                            <td>FFmpeg developers · GPL-3.0-or-later (PS5) / LGPL-2.1-or-later (PS4)</td>
+                        </tr>
+                        <tr>
+                            <td>dav1d</td>
+                            <td>AV1 video decoding</td>
+                            <td>VideoLAN &amp; dav1d authors · BSD-2-Clause</td>
+                        </tr>
+                        <tr>
+                            <td>x264</td>
+                            <td>Linked with PacBrew's FFmpeg on PS5</td>
+                            <td>x264 project · GPL-2.0-or-later</td>
+                        </tr>
+                        <tr>
+                            <td>libcurl, OpenSSL, Mbed TLS</td>
+                            <td>HTTPS &amp; TLS encryption (plus Mozilla CA bundle on PS4)</td>
+                            <td>Daniel Stenberg &amp; contributors (curl); OpenSSL Project &amp; Mbed TLS contributors (Apache-2.0); Mozilla Foundation (MPL-2.0)</td>
+                        </tr>
+                        <tr>
+                            <td>libpsl, Zstandard, zlib, bzip2, liblzma, GNU libiconv</td>
+                            <td>Compression, suffix lists, text encodings</td>
+                            <td>MIT / BSD / Zlib / bzip2 / Public domain / LGPL-2.1-or-later</td>
+                        </tr>
+                        <tr>
+                            <td>LLVM libc++, libc++abi, libunwind, compiler-rt, OpenLibm, PS5 Payload SDK</td>
+                            <td>C++ runtime, math, and PS5 update helper start-up</td>
+                            <td>LLVM contributors (Apache-2.0 WITH LLVM-exception); Julia / FreeBSD / Sun (MIT/BSD); John Törnblom (GPL-3.0-or-later)</td>
+                        </tr>
+                        <tr>
+                            <td>yyjson, QR Code generator, stb, miniz, Inigo Quilez SDFs</td>
+                            <td>JSON, QR codes, images/audio, zip unpacking, 2D shader shapes</td>
+                            <td>YaoYuan, Project Nayuki, Sean Barrett, Rich Geldreich / RAD / Valve, Inigo Quilez · MIT</td>
+                        </tr>
+                        <tr>
+                            <td>SDL3</td>
+                            <td>Window, OpenGL, audio, and input on Windows &amp; Linux</td>
+                            <td>Sam Lantinga &amp; SDL contributors · Zlib</td>
+                        </tr>
+                        <tr>
+                            <td>Google Sans Flex</td>
+                            <td>Game UI and website typeface (<a href="fonts/GoogleSansFlex-LICENSE.txt">OFL-1.1 licence</a>)</td>
+                            <td>2015 The Google Sans Flex Authors · OFL-1.1</td>
+                        </tr>
+                        <tr>
+                            <td>Noto Sans</td>
+                            <td>Greek and Cyrillic fallback typeface in the game</td>
+                            <td>2022 The Noto Project Authors · OFL-1.1</td>
+                        </tr>
+                        <tr>
+                            <td>DejaVu Sans Mono</td>
+                            <td>Monospace numbers and codes (<a href="fonts/DejaVu-LICENSE.txt">Bitstream Vera licence</a>)</td>
+                            <td>2003 Bitstream, Inc. · Bitstream Vera licence</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>Independence</h2>
+            <p>GoldenNote is an independent homebrew project. It is not connected with, endorsed by, or approved by Sony Interactive Entertainment, Microsoft, Google/YouTube, or any other karaoke game. No Sony code, keys, or proprietary modules are included in GoldenNote or on this site.</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <strong><span class="word-gold">Golden</span><span class="word-note">Note</span></strong> · Free karaoke software (GPL-3.0-or-later)
+                </div>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                </ul>
+            </div>
+            <p class="footer-legal">
+                GoldenNote is an independent open-source project and is not connected with, endorsed by, or approved by Sony Interactive Entertainment, Microsoft, Google/YouTube, or any other karaoke game. PlayStation, PS5, PS4, Windows, and YouTube are trademarks of their respective owners. This website sets no cookies and makes no outside requests.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

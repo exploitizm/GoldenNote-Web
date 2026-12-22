@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>GoldenNote Disco</title>
+  <rect width="512" height="512" fill="#310832"/>
+  <g fill="none" stroke-width="44" stroke-linecap="round">
+    <path d="M117 222L290 189" stroke="#18D1C9"/>
+    <path d="M86 286L290 248" stroke="#FF406C"/>
+    <path d="M71 348L270 311" stroke="#FF8512"/>
+  </g>
+  <path stroke="#310832" stroke-width="13" fill="#FFD00A" d="M293 65Q297 49 314 57C358 80 443 78 458 144C471 200 432 245 386 260C429 188 377 189 326 166L300 335C317 404 254 465 188 461C123 457 110 389 144 338C168 302 209 281 251 292Z"/>
+  <path fill="#310832" d="M217 314C224 360 230 366 277 374C230 381 224 387 217 434C210 387 204 381 157 374C204 366 210 360 217 314Z"/>
+</svg>
