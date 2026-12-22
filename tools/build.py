@@ -41,6 +41,10 @@ FORBIDDEN_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 ]
 
 OUTSIDE_URL_RE = re.compile(r"(?:https?:)?//[^\s\"'<>)]+", re.IGNORECASE)
+# The only outside addresses the site may name: links to the project page, and the site's own
+# address, which social previews need in og:image.
+PROJECT_URL = "https://github.com/exploitizm/GoldenNote"
+SITE_URL = "https://exploitizm.github.io/GoldenNote-Web/"
 ALLOWED_SVG_XMLNS = "http://www.w3.org/2000/svg"
 ALLOWED_FONT_LICENCE_FILES = frozenset({
     "GoogleSansFlex-LICENSE.txt",
@@ -185,6 +189,10 @@ class PageInspector(HTMLParser):
             self.errors.append(f"{self.filename}: missing strict Content-Security-Policy meta tag")
 
 
+def is_project_url(url: str) -> bool:
+    return url == PROJECT_URL or url.startswith(PROJECT_URL + "/")
+
+
 def render_releases_html(manifest: dict) -> str:
     """Renders the download rows from site/releases.json."""
     rows: list[str] = []
@@ -194,11 +202,14 @@ def render_releases_html(manifest: dict) -> str:
         note = html_escape(str(item.get("note", "")))
         available = bool(item.get("available", False))
         url = str(item.get("url", "")).strip()
+        source_url = str(item.get("source_url", "")).strip()
         version = html_escape(str(item.get("version", "")).strip())
         status = html_escape(str(item.get("status", "Coming soon")))
         if available and url:
             label = f"Download {version}".strip() if version else status
             action = f'<a class="btn btn-primary" href="{html_escape(url)}">{label}</a>'
+            if source_url:
+                action += f'<a class="download-source" href="{html_escape(source_url)}">Source code</a>'
         else:
             action = f'<span class="badge badge--soon">{status}</span>'
         rows.append(
@@ -265,6 +276,8 @@ def check_text_file(path: Path, rel: str) -> list[str]:
 
     for match in OUTSIDE_URL_RE.finditer(text):
         url = match.group(0)
+        if is_project_url(url) or url.startswith(SITE_URL + "img/"):
+            continue
         if path.suffix == ".svg" and url == ALLOWED_SVG_XMLNS:
             continue
         # Ignore JS/CSS comments like // GoldenNote...
@@ -306,6 +319,10 @@ def check_site(out_dir: Path) -> tuple[list[str], dict[str, int]]:
     # Check all local links & fragment anchors across HTML pages.
     for rel, inspector in pages.items():
         for kind, raw_href in inspector.links:
+            if kind == "a" and is_project_url(raw_href):
+                continue
+            if kind == "og:image":
+                raw_href = raw_href.removeprefix(SITE_URL)
             parts = urlsplit(raw_href)
             if parts.scheme or parts.netloc:
                 errors.append(f"{rel}: external {kind} reference '{raw_href}'")

@@ -922,6 +922,13 @@ body:has(#trailer[open]) {
     justify-self: start;
 }
 
+.download-source {
+    display: block;
+    margin-top: 0.7rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
 @media (min-width: 720px) {
     .download-status {
         justify-self: end;

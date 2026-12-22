@@ -71,6 +71,32 @@ class WebsiteTests(unittest.TestCase):
             errors, _ = website_build.check_site(out_dir)
             self.assertTrue(any("outside address" in e for e in errors), errors)
 
+    def test_only_links_to_the_project_page_leave_the_site(self) -> None:
+        project = website_build.PROJECT_URL
+        for text, allowed in (
+            (f'<a href="{project}/releases">x</a>', True),
+            (f'<a href="{project}-Other">x</a>', False),
+            ('<a href="https://github.com/someone/else">x</a>', False),
+            (f'<img src="{project}/x.png" alt="">', False),
+            (f'<a href="{website_build.SITE_URL}img/og-preview.jpg">x</a>', False),
+        ):
+            with self.subTest(text), tempfile.TemporaryDirectory() as tmp:
+                src_dir, out_dir = Path(tmp) / "src", Path(tmp) / "out"
+                shutil.copytree(SITE, src_dir)
+                page = src_dir / "help.html"
+                page.write_text(page.read_text(encoding="utf-8").replace("No songs are included", text),
+                                encoding="utf-8")
+                website_build.build_site(src_dir, out_dir)
+                errors, _ = website_build.check_site(out_dir)
+                self.assertEqual(not errors, allowed, errors)
+
+    def test_available_release_links_download_and_source(self) -> None:
+        url = website_build.PROJECT_URL + "/releases/tag/1"
+        html = website_build.render_releases_html({"platforms": [
+            {"name": "PS5", "available": True, "version": "1.0.0", "url": url, "source_url": url + "#src"}]})
+        self.assertIn(f'href="{url}">Download 1.0.0</a>', html)
+        self.assertIn(f'href="{url}#src">Source code</a>', html)
+
     def test_catches_forbidden_words(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             src_dir = Path(tmp) / "src"

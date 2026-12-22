@@ -18,7 +18,7 @@ make test                  # tests of the build and the local server
 - Copies `site/` to `dist/` and renders the download rows in `index.html` from `site/releases.json`.
 - Checks HTML structure (`<!doctype html>`, `lang`, `<title>`, `<meta name="description">`, `og:image`, strict CSP `<meta>`, matching tags, `alt` attributes on every `<img>`, no inline styles/scripts/handlers, no duplicate `id`s).
 - Checks every local link and `#anchor` target.
-- Rejects outside URLs (`http://`, `https://`, `//`) and forbidden words (AllKaraoke, old working names, Sony module filenames, local paths, email addresses, private LAN IPs).
+- Rejects outside URLs (`http://`, `https://`, `//`), except links to the project page (`PROJECT_URL`) and the site's own address in `og:image` (`SITE_URL`), and forbidden words (AllKaraoke, old working names, Sony module filenames, local paths, email addresses, private LAN IPs).
 - Verifies that `site/_headers` sets a strict `Content-Security-Policy` with `default-src 'none'` and `frame-ancestors 'none'`.
 - Verifies that font licence texts sit beside the web fonts in `site/fonts/`.
 - Enforces size budgets: first view under 500 KiB and whole `index.html` page under 2 MiB (using the WebP assets).
@@ -57,7 +57,7 @@ Three images are PS5 footage taken from `GoldenNote-Party-Trailer.mp4`, which us
 
 ## Updating downloads
 
-Edit **`site/releases.json`** — it is the single place that controls every platform's release status and link. Run `make` to regenerate `dist/index.html` and re-run all checks.
+Edit **`site/releases.json`** — it is the single place that controls every platform's release status and links. For a published platform set `available` to `true` and fill in `version`, `url` and `source_url`. Run `make` to regenerate `dist/index.html` and re-run all checks.
 
 ## Verification of statements on the site
 
@@ -90,36 +90,3 @@ Every factual claim on the website maps to a file in the GoldenNote game reposit
 | Not built yet: leaderboards, built-in song library, SingStar USB microphones on consoles | the roadmap, `docs/ONLINE.md`, tasks T-010, T-044–T-047 |
 | Third-party credits, Independent JPEG Group notice, licences, font licences | `THIRD_PARTY_NOTICES.md`, `licences/components.json`, `third_party/fonts/` |
 | Local logs contain no tokens, cookies, passwords, or voice recordings | `docs/PS4.md`, `docs/PC.md` |
-
-## What to fill in before publishing
-
-Do **not** publish until the items of the project's sharing checklist are resolved:
-
-1. **Sharing blockers (the sharing checklist and its decisions):**
-   - Resolve the ElevenLabs sound-effects licence question (confirm plan or replace the 20 menu `.wav` files).
-   - Run a trademark check on the name *GoldenNote* (D-041).
-   - Prepare Corresponding Source archives (own source via the game's `tools/make-source-archive.sh`, pinned upstream archives, and MSYS2 source packages for Windows).
-2. **Project page & contact links:**
-   - Replace `"project_url": ""` in `site/releases.json` and the `"project page (link coming when published)"` placeholders in `site/index.html`, `site/help.html`, `site/credits.html`, and `site/privacy.html` with the public repository URL.
-   - Note: once you intentionally add your public project-page link, update `OUTSIDE_URL_RE` / allowlist in `tools/build.py` to allow only that exact project-page origin.
-3. **Downloads:**
-   - Update `site/releases.json` with `available: true`, `version`, `url`, and `source_url` for each platform you publish, then run `make`.
-4. **Open Graph URL (optional, for social link previews):**
-   - If you host on a custom domain, set `og:url` and make `og:image` an absolute `https://<your-domain>/img/og-preview.jpg` URL in the four HTML files.
-
-## How to publish
-
-### Option A: Cloudflare Pages (recommended for `_headers`)
-
-Cloudflare Pages honors `dist/_headers` directly, delivering `Content-Security-Policy` (including `frame-ancestors 'none'`), `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, and `Permissions-Policy` as HTTP response headers.
-
-1. Run `make` locally (or configure the Cloudflare Pages build command as `python3 tools/build.py`).
-2. Set the **Build output directory** to `dist`.
-3. Attach your custom domain or use the assigned `*.pages.dev` address.
-4. After deployment, inspect the network tab in a browser to confirm zero external requests and verify the response headers from `_headers`.
-
-### Option B: GitHub Pages
-
-1. Every push to `main` runs `.github/workflows/pages.yml`, which tests the site, builds `dist/` and publishes it at `https://exploitizm.github.io/GoldenNote-Web/`. The repository's Pages source must be set to GitHub Actions.
-2. Add a `CNAME` file in `site/` if using a custom domain.
-3. **Header note:** GitHub Pages ignores `_headers`. The `<meta http-equiv="Content-Security-Policy">` tag in every HTML page still enforces `default-src 'none'` and self-only resources, except `frame-ancestors 'none'` (which browsers only enforce via an HTTP header). If strict framing protection via HTTP headers is important, prefer Cloudflare Pages or put Cloudflare in front of GitHub Pages.
