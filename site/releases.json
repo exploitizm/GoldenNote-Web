@@ -6,45 +6,45 @@
       "id": "ps5",
       "name": "PS5",
       "requirement": "Homebrew console only",
-      "available": false,
-      "status": "Coming soon",
-      "version": "",
-      "url": "",
-      "source_url": "",
-      "note": "Tested on firmware 12.70 with ShadowMount+. Distributed as a folder/ZIP with full source."
+      "available": true,
+      "status": "Available",
+      "version": "1.0.0",
+      "url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/PPSA99361.zip",
+      "source_url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/GoldenNote-01.000.000-source.tar.gz",
+      "note": "App folder as a ZIP. Tested on firmware 12.70 with ShadowMount+."
     },
     {
       "id": "ps4",
       "name": "PS4",
       "requirement": "Homebrew console only",
-      "available": false,
-      "status": "Coming soon",
-      "version": "",
-      "url": "",
-      "source_url": "",
-      "note": "Requires two graphics modules from your own PS4 (never bundled). Distributed as a PKG with full source."
+      "available": true,
+      "status": "Available",
+      "version": "1.0.0",
+      "url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/GoldenNote-1.0.0-PS4.pkg",
+      "source_url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/GoldenNote-01.000.000-source.tar.gz",
+      "note": "Requires two graphics modules from your own PS4 (never bundled)."
     },
     {
       "id": "windows",
       "name": "Windows",
       "requirement": "Windows 64-bit",
-      "available": false,
-      "status": "Coming soon",
-      "version": "",
-      "url": "",
-      "source_url": "",
-      "note": "Portable folder with required libraries and licences."
+      "available": true,
+      "status": "Available",
+      "version": "1.0.0",
+      "url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/GoldenNote-1.0.0-Setup-x64.exe",
+      "source_url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/GoldenNote-01.000.000-source.tar.gz",
+      "note": "Installer, not signed. A portable ZIP is on the project page."
     },
     {
       "id": "linux",
       "name": "Linux",
-      "requirement": "Build from source",
-      "available": false,
-      "status": "Coming soon",
-      "version": "",
-      "url": "",
-      "source_url": "",
-      "note": "Developer build using your system libraries (make pc / make run-pc)."
+      "requirement": "64-bit PC",
+      "available": true,
+      "status": "Available",
+      "version": "1.0.0",
+      "url": "https://github.com/exploitizm/GoldenNote/releases/tag/01.000.000",
+      "source_url": "https://github.com/exploitizm/GoldenNote/releases/download/01.000.000/GoldenNote-01.000.000-source.tar.gz",
+      "note": "Flatpak, .deb for Ubuntu 26.04 and .rpm for Fedora 44, not signed."
     }
   ]
 }

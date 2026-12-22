@@ -138,7 +138,7 @@ class WebsiteTests(unittest.TestCase):
             shutil.copytree(SITE, src_dir)
             manifest_path = src_dir / "releases.json"
             data = json.loads(manifest_path.read_text(encoding="utf-8"))
-            data["platforms"][0]["status"] = "Test release"
+            data["platforms"][0].update(available=False, status="Test release")
             manifest_path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
             website_build.build_site(src_dir, out_dir)
             index_html = (out_dir / "index.html").read_text(encoding="utf-8")
