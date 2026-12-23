@@ -86,7 +86,7 @@ Every factual claim on the website maps to a file in the GoldenNote game reposit
 | PS5 status: homebrew consoles only; tested on firmware 12.70 with ShadowMount+; DualSense mic + phones; PS5-to-PC online room tested | `README.md`, tasks T-001, T-007, T-039, T-063 |
 | PS4 status: homebrew consoles only; tested on PS4 (720p H.264, phones, scoring); wired DS4 headset supported, not yet tested; needs two graphics modules from user's own console (never included); online rooms awaiting console test | `docs/PS4.md`, the sharing checklist, tasks T-054, T-067 |
 | Windows status: native build tested for scanning, singing, and room server; supports choosing up to four local mics | `docs/PC.md`, tasks T-031, T-032, T-065 |
-| Linux status: developer build (`make pc` / `make run-pc`) using system libraries, not a standalone package | `docs/PC.md`, the sharing checklist |
+| Linux status: Flatpak, `.deb` (Ubuntu 26.04) and `.rpm` (Fedora 44) packages, not signed; or build it with `make pc` | the 1.0.0 release, `docs/PC.md` |
 | Not built yet: leaderboards, built-in song library, SingStar USB microphones on consoles | the roadmap, `docs/ONLINE.md`, tasks T-010, T-044–T-047 |
 | Third-party credits, Independent JPEG Group notice, licences, font licences | `THIRD_PARTY_NOTICES.md`, `licences/components.json`, `third_party/fonts/` |
 | Local logs contain no tokens, cookies, passwords, or voice recordings | `docs/PS4.md`, `docs/PC.md` |
